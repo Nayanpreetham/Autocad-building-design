@@ -13,6 +13,8 @@ Floor plan
 Dimensions and layout
 Wall thickness and structural elements
 Drawn with standard engineering conventions and scale
+
+
 2. Bill of Quantities (BOQ)
 
 The BOQ contains item-wise quantity calculations derived from the AutoCAD drawings.
@@ -28,6 +30,8 @@ Doors and windows
 Purpose:
 Converts design into measurable construction quantities
 Forms the base for cost estimation
+
+
 3. Cost Estimation
 Prepared using standard rates (CPWD/market rates basis)
 Includes:
@@ -49,25 +53,36 @@ Organized quantities into structured format
 Cost Estimation
 Applied rates to each item
 Computed total project cost
-Tools Used
+
+
+Tools Used :-
+
 AutoCAD – for drafting and design
 Microsoft Excel – for BOQ and cost estimation
-Key Features
+
+
+Key Features :-
+
 Accurate linkage between design and estimation
 Structured BOQ for practical use
 Realistic cost calculation approach
 Follows standard civil engineering practices
-Applications
-Useful for:
+
+Applications Useful for :-
+
 Civil engineering students (academic projects)
 Internship portfolios (core companies)
 Understanding estimation and costing
 Basic tender preparation knowledge
-Limitations
+
+Limitations :-
+
 Based on assumed or standard rates (may vary by location)
 Structural design validation (like STAAD/ETABS) not included
 Focus is on estimation, not detailed structural analysis
-Future Improvements
+
+Future Improvements :-
+
 Integration with structural design software (STAAD/ETABS)
 Inclusion of 3D modeling (Revit)
 Dynamic cost estimation based on real-time market rates
